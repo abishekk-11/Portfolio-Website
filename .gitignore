@@ -1,0 +1,8 @@
+# Local dependencies and generated output
+node_modules/
+dist/
+
+# macOS metadata and package-manager logs
+.DS_Store
+pnpm-debug.log*
+npm-debug.log*
