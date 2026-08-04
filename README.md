@@ -1,6 +1,6 @@
 # Abishekk Krishna | Portfolio Website
 
-A responsive, single page portfolio that presents my education, technical skills, experience, projects, and achievements. It is designed to give internship recruiters and collaborators a fast, clear view of the work behind the résumé.
+A responsive, single page portfolio that presents my education, technical skills, experience, projects, and achievements. It is designed to give internship recruiters and collaborators a fast, clear view of the work behind the resume.
 
 ## Project intent
 
