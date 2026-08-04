@@ -1,10 +1,10 @@
 # Abishekk Krishna | Portfolio Website
 
-A responsive, single-page portfolio that presents Abishekk Krishna's education, technical skills, experience, projects, and achievements. It is designed to give internship recruiters and collaborators a fast, clear view of the work behind the résumé.
+A responsive, single page portfolio that presents my education, technical skills, experience, projects, and achievements. It is designed to give internship recruiters and collaborators a fast, clear view of the work behind the résumé.
 
 ## Project intent
 
-This site turns a traditional résumé into a polished digital portfolio. It pairs a dark, starfield-inspired visual system with detailed, recruiter-friendly summaries of cloud, frontend, data, systems, and education experience.
+This site turns a traditional resume into a polished digital portfolio. It pairs a dark, starfield inspired visual system with detailed, user friendly summaries of cloud, frontend, data, systems, and education experience.
 
 The goal is simple: make it easy to understand what I have built, the technologies I have used, and the kinds of opportunities I am pursuing.
 
@@ -29,11 +29,12 @@ The site also documents the technologies represented in my coursework and projec
 - **AI-assisted tools:** GitHub Copilot, Cursor AI, Claude Code, Synk AI, and Gemini
 - **Relevant coursework:** Operating Systems, Software Engineering, Regression Analysis, Database Systems, Computer Architecture, Statistical Inference, Text Mining, Statistical Quality Control, Computational Problem Solving, Data Structures, Discrete Mathematics, and Analysis of Algorithms
 
-## Featured work
+## Featured work+ More on my Github
 
-- **Pitch IQ / Match Predictor:** A full-stack soccer prediction platform with a Python/FastAPI machine-learning API, an interactive JavaScript dashboard, and per-league models for Europe's top five soccer leagues.
-- **SERVD:** A Ruby on Rails and PostgreSQL volunteer-discovery platform with interest-based event recommendations and relational data models.
+- **Pitch IQ / Match Predictor:** A full-stack soccer prediction platform with a Python/FastAPI machine learning API, an interactive JavaScript dashboard, and per league models for Europe's top five soccer leagues.
+- **SERVD:** A Ruby on Rails and PostgreSQL volunteer discovery platform with interest based event recommendations and relational data models.
 - **Multi-Threaded Chat Application:** A C application built with TCP sockets and POSIX threads, featuring concurrent chat rooms, message broadcasting, and peer file streaming.
+  
 
 ## Run the project locally
 
@@ -103,7 +104,7 @@ The generated production files are written to `dist/` and are intentionally excl
 
 - Responsive layouts for desktop, tablet, and mobile screens
 - Semantic landmarks, descriptive image alternative text, and accessible navigation labels
-- Keyboard-friendly links and menu controls
+- Keyboard friendly links and menu controls
 - Reduced-motion support through `prefers-reduced-motion`
 - Core content remains visible even when JavaScript is unavailable
 
@@ -113,6 +114,4 @@ The generated production files are written to `dist/` and are intentionally excl
 - [GitHub](https://github.com/abishekk-11)
 - [Email](mailto:abishekk.0914@gmail.com)
 
-## License
 
-This is a personal portfolio. Please do not reuse the personal content, résumé, or images without permission.
